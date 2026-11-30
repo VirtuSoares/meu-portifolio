@@ -33,7 +33,7 @@ const PROJECTS = [
       { label: "Tela Inicial", src: "assets/projetos/i-love-rh/tela-inicial.png", type: "desktop" }
     ],
     actionType: "figma",
-    figmaUrl: "https://www.figma.com/proto/whJ4t4F97QMDcmzEmMEZqm/Sem-t%C3%ADtulo?node-id=1-2&p=f&t=ZpoRRFP602qpEIRK-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2" 
+    figmaUrl: "https://www.figma.com/proto/whJ4t4F97QMDcmzEmMEZqm/Sem-t%C3%ADtulo?node-id=1-2&p=f&t=ZpoRRFP602qpEIRK-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2"
   },
   {
     id: "pokedex",
@@ -177,7 +177,7 @@ const CERTIFICATES = [
     description: "Fundamentos de aprendizado de máquina, preparação de dados, treinamento e avaliação de modelos.",
     image: "assets/certificados/certificado-9.png"
   },
-  
+
 ];
 
 const root = document.documentElement;
@@ -319,7 +319,7 @@ function renderMockup(project) {
       >${image.label}</button>
     `).join("")
     : "";
-
+  phoneShell.classList.remove("certificate-document");
   phoneShell.classList.toggle("desktop-browser", project.frame === "browser");
   phoneShell.classList.toggle("desktop", project.images[0]?.type === "desktop");
   phoneShell.classList.toggle("phone", project.frame === "mobile");
